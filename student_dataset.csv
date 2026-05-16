@@ -1,0 +1,241 @@
+Roll No,Name,Semester,Department,Attendance (%),Mathematics Marks,Data Structures Marks,DBMS Marks,Operating Systems Marks,Computer Networks Marks,Avg Internal Marks,Backlogs,CGPA,Placement Eligible,Attendance Status,Risk Category
+CS21001,Ananya Sharma,1,Computer Science,89,65,61,58,47,43,54.8,0,7.26,Yes,Safe,Low Risk
+CS21002,Rohan Sharma,1,Civil,69,34,33,41,57,59,44.8,2,6.65,No,Warning,High Risk
+CS22003,Priya Sharma,2,Civil,68,58,87,65,30,50,58.0,0,7.45,No,Warning,Medium Risk
+CS23004,Kiran Sharma,3,Electronics,51,57,73,43,41,78,58.4,1,7.2,No,Critical,High Risk
+CS23005,Deepak Sharma,3,Civil,58,35,88,98,45,78,68.8,1,7.93,No,Critical,High Risk
+CS23006,Sneha Sharma,3,Civil,54,38,35,59,67,40,47.8,2,7.02,No,Critical,High Risk
+CS24007,Arjun Sharma,4,Electronics,71,76,50,77,75,56,66.8,0,7.91,No,Warning,Medium Risk
+CS21008,Pooja Sharma,1,Civil,82,51,98,61,50,89,69.8,0,7.84,Yes,Safe,Low Risk
+CS22009,Vikram Sharma,2,Electronics,95,37,59,34,70,81,56.2,0,7.01,Yes,Safe,Low Risk
+CS22010,Meera Sharma,2,Civil,87,70,57,93,80,88,77.6,0,8.08,Yes,Safe,Low Risk
+CS22011,Rahul Sharma,2,Information Technology,89,98,63,84,81,76,80.4,0,8.3,Yes,Safe,Low Risk
+CS22012,Divya Sharma,2,Civil,73,41,36,44,49,50,44.0,2,6.46,No,Warning,High Risk
+CS21013,Aditya Sharma,1,Mechanical,66,89,97,62,31,44,64.6,0,7.8,No,Warning,Medium Risk
+CS23014,Kavya Sharma,3,Electronics,49,67,85,50,88,30,64.0,3,8.0,No,Critical,High Risk
+CS22015,Suresh Sharma,2,Civil,48,68,94,55,49,77,68.6,2,7.9,No,Critical,High Risk
+CS21016,Nisha Sharma,1,Civil,62,92,32,44,76,69,62.6,0,7.33,No,Warning,Medium Risk
+CS22017,Rajesh Sharma,2,Civil,47,40,92,38,98,46,62.8,2,7.68,No,Critical,High Risk
+CS22018,Swati Sharma,2,Electronics,75,84,57,55,69,81,69.2,0,8.3,Yes,Safe,Low Risk
+CS23019,Manish Sharma,3,Mechanical,75,87,45,61,58,38,57.8,0,7.15,Yes,Safe,Low Risk
+CS22020,Lata Sharma,2,Civil,56,30,39,37,59,38,40.6,1,6.62,No,Critical,High Risk
+CS21021,Vivek Sharma,1,Civil,57,65,92,57,46,90,70.0,2,8.18,No,Critical,High Risk
+CS24022,Anjali Sharma,4,Information Technology,48,42,85,75,84,82,73.6,4,8.44,No,Critical,High Risk
+CS21023,Sanjay Sharma,1,Computer Science,45,81,73,43,61,54,62.4,2,7.56,No,Critical,High Risk
+CS22024,Rekha Sharma,2,Mechanical,53,65,89,61,39,86,68.0,5,7.52,No,Critical,High Risk
+CS21025,Nikhil Sharma,1,Computer Science,90,60,51,82,92,91,75.2,0,8.01,Yes,Safe,Low Risk
+CS24026,Bhavna Sharma,4,Computer Science,52,78,30,79,63,88,67.6,3,7.76,No,Critical,High Risk
+CS24027,Harish Sharma,4,Information Technology,54,67,57,37,37,70,53.6,1,6.69,No,Critical,High Risk
+CS24028,Sunita Sharma,4,Civil,96,97,50,37,95,40,63.8,0,7.89,Yes,Safe,Low Risk
+CS21029,Gaurav Sharma,1,Civil,46,60,81,45,61,35,56.4,5,6.87,No,Critical,High Risk
+CS23030,Preeti Sharma,3,Electronics,55,70,60,63,80,46,63.8,3,7.57,No,Critical,High Risk
+CS21031,Sachin Sharma,1,Computer Science,71,42,39,98,57,94,66.0,0,7.54,No,Warning,Medium Risk
+CS23032,Jyoti Sharma,3,Computer Science,57,77,66,50,86,68,69.4,5,8.3,No,Critical,High Risk
+CS21033,Ravi Sharma,1,Civil,61,43,47,63,44,43,48.0,2,6.78,No,Warning,High Risk
+CS23034,Suman Sharma,3,Electronics,80,56,73,56,63,94,68.4,0,7.85,Yes,Safe,Low Risk
+CS21035,Tushar Sharma,1,Computer Science,82,84,65,35,30,72,57.2,0,7.46,Yes,Safe,Low Risk
+CS23036,Geeta Sharma,3,Information Technology,89,86,84,31,44,39,56.8,0,7.58,Yes,Safe,Low Risk
+CS22037,Akash Sharma,2,Civil,44,77,48,85,46,35,58.2,3,7.19,No,Critical,High Risk
+CS21038,Shweta Sharma,1,Electronics,55,61,43,75,82,49,62.0,2,7.8,No,Critical,High Risk
+CS22039,Mohit Sharma,2,Mechanical,43,52,72,82,61,64,66.2,2,7.97,No,Critical,High Risk
+CS21040,Komal Sharma,1,Mechanical,97,34,90,58,55,88,65.0,0,7.55,Yes,Safe,Low Risk
+CS22041,Varun Sharma,2,Information Technology,43,54,81,72,65,38,62.0,3,7.39,No,Critical,High Risk
+CS24042,Pallavi Sharma,4,Civil,63,33,44,63,52,63,51.0,0,6.54,No,Warning,Medium Risk
+CS24043,Shiv Sharma,4,Electronics,88,70,85,95,44,79,74.6,0,8.52,Yes,Safe,Low Risk
+CS22044,Neha Sharma,2,Electronics,44,85,30,96,98,55,72.8,3,8.05,No,Critical,High Risk
+CS23045,Yash Sharma,3,Civil,62,45,68,94,69,82,71.6,0,7.9,No,Warning,Medium Risk
+CS23046,Asha Sharma,3,Civil,50,54,83,78,52,68,67.0,4,7.82,No,Critical,High Risk
+CS21047,Dev Sharma,1,Electronics,60,56,85,71,89,86,77.4,0,8.31,No,Warning,Medium Risk
+CS22048,Rita Sharma,2,Civil,72,51,40,66,95,72,64.8,0,7.34,No,Warning,Medium Risk
+CS22049,Piyush Sharma,2,Electronics,56,55,48,33,35,61,46.4,4,6.74,No,Critical,High Risk
+CS21050,Chetna Sharma,1,Mechanical,68,54,79,93,81,61,73.6,0,7.87,No,Warning,Medium Risk
+CS21051,Ananya Mehta,1,Computer Science,91,84,58,52,96,89,75.8,0,7.91,Yes,Safe,Low Risk
+CS22052,Rohan Mehta,2,Computer Science,71,47,89,97,70,86,77.8,0,8.47,No,Warning,Medium Risk
+CS24053,Priya Mehta,4,Civil,70,50,90,87,63,61,70.2,0,8.23,No,Warning,Medium Risk
+CS23054,Kiran Mehta,3,Civil,73,60,65,86,39,66,63.2,0,7.36,No,Warning,Medium Risk
+CS23055,Deepak Mehta,3,Electronics,76,40,47,49,59,79,54.8,0,7.27,Yes,Safe,Low Risk
+CS22056,Sneha Mehta,2,Computer Science,68,82,72,89,83,37,72.6,0,7.86,No,Warning,Medium Risk
+CS24057,Arjun Mehta,4,Mechanical,91,32,78,91,30,75,61.2,0,7.3,Yes,Safe,Low Risk
+CS24058,Pooja Mehta,4,Mechanical,76,58,92,58,64,85,71.4,0,8.02,Yes,Safe,Low Risk
+CS24059,Vikram Mehta,4,Electronics,84,81,51,89,46,98,73.0,0,7.74,Yes,Safe,Low Risk
+CS24060,Meera Mehta,4,Civil,78,33,40,84,47,89,58.6,0,7.07,Yes,Safe,Low Risk
+CS23061,Rahul Mehta,3,Mechanical,62,57,88,71,73,78,73.4,0,7.96,No,Warning,Medium Risk
+CS24062,Divya Mehta,4,Electronics,95,40,90,32,36,74,54.4,0,6.87,No,Safe,Medium Risk
+CS21063,Aditya Mehta,1,Computer Science,90,33,61,55,32,49,46.0,0,6.33,No,Safe,Medium Risk
+CS21064,Kavya Mehta,1,Civil,55,89,62,77,51,44,64.6,2,8.02,No,Critical,High Risk
+CS21065,Suresh Mehta,1,Civil,43,69,78,80,55,39,64.2,5,7.78,No,Critical,High Risk
+CS22066,Nisha Mehta,2,Computer Science,86,68,45,35,74,98,64.0,0,7.56,Yes,Safe,Low Risk
+CS23067,Rajesh Mehta,3,Computer Science,74,73,31,83,92,43,64.4,0,7.59,No,Warning,Medium Risk
+CS23068,Swati Mehta,3,Mechanical,87,49,85,52,96,64,69.2,0,8.0,Yes,Safe,Low Risk
+CS24069,Manish Mehta,4,Mechanical,69,64,71,61,41,65,60.4,0,7.73,No,Warning,Medium Risk
+CS22070,Lata Mehta,2,Mechanical,78,78,73,33,93,71,69.6,0,7.67,Yes,Safe,Low Risk
+CS22071,Vivek Mehta,2,Electronics,93,63,73,65,65,31,59.4,0,7.38,Yes,Safe,Low Risk
+CS22072,Anjali Mehta,2,Computer Science,57,82,92,60,90,92,83.2,4,8.91,No,Critical,High Risk
+CS21073,Sanjay Mehta,1,Electronics,56,81,61,69,77,90,75.6,5,8.28,No,Critical,High Risk
+CS24074,Rekha Mehta,4,Civil,63,75,88,64,69,62,71.6,0,7.82,No,Warning,Medium Risk
+CS22075,Nikhil Mehta,2,Electronics,49,98,53,54,57,91,70.6,3,8.16,No,Critical,High Risk
+CS23076,Bhavna Mehta,3,Computer Science,95,54,67,59,76,52,61.6,0,7.33,Yes,Safe,Low Risk
+CS22077,Harish Mehta,2,Electronics,44,36,67,46,92,43,56.8,1,7.28,No,Critical,High Risk
+CS24078,Sunita Mehta,4,Mechanical,70,73,53,36,62,91,63.0,0,7.26,No,Warning,Medium Risk
+CS21079,Gaurav Mehta,1,Mechanical,73,39,36,49,49,68,48.2,0,7.15,No,Warning,Medium Risk
+CS21080,Preeti Mehta,1,Civil,90,83,58,96,78,87,80.4,0,8.85,Yes,Safe,Low Risk
+CS23081,Sachin Mehta,3,Civil,69,69,37,42,56,57,52.2,0,6.78,No,Warning,Medium Risk
+CS21082,Jyoti Mehta,1,Information Technology,57,52,39,50,30,82,50.6,4,7.03,No,Critical,High Risk
+CS24083,Ravi Mehta,4,Electronics,44,59,66,66,88,39,63.6,2,7.94,No,Critical,High Risk
+CS22084,Suman Mehta,2,Mechanical,49,58,49,64,48,39,51.6,1,6.67,No,Critical,High Risk
+CS23085,Tushar Mehta,3,Civil,89,66,86,45,89,68,70.8,0,8.15,Yes,Safe,Low Risk
+CS23086,Geeta Mehta,3,Civil,76,93,86,40,35,85,67.8,0,8.02,Yes,Safe,Low Risk
+CS23087,Akash Mehta,3,Computer Science,47,59,32,64,35,52,48.4,4,6.78,No,Critical,High Risk
+CS24088,Shweta Mehta,4,Electronics,53,85,92,41,90,74,76.4,4,8.17,No,Critical,High Risk
+CS21089,Mohit Mehta,1,Information Technology,63,82,93,66,81,34,71.2,0,7.98,No,Warning,Medium Risk
+CS23090,Komal Mehta,3,Electronics,62,44,81,95,30,89,67.8,0,7.76,No,Warning,Medium Risk
+CS22091,Varun Mehta,2,Civil,65,93,86,36,56,64,67.0,0,7.82,No,Warning,Medium Risk
+CS23092,Pallavi Mehta,3,Mechanical,86,92,45,33,60,50,56.0,0,7.03,Yes,Safe,Low Risk
+CS21093,Shiv Mehta,1,Civil,68,41,58,44,89,45,55.4,0,7.27,No,Warning,Medium Risk
+CS22094,Neha Mehta,2,Mechanical,87,67,95,64,83,91,80.0,0,8.88,Yes,Safe,Low Risk
+CS22095,Yash Mehta,2,Mechanical,77,48,79,54,95,47,64.6,0,7.94,Yes,Safe,Low Risk
+CS23096,Asha Mehta,3,Mechanical,63,94,64,30,66,68,64.4,0,7.91,No,Warning,Medium Risk
+CS24097,Dev Mehta,4,Information Technology,70,98,91,74,72,78,82.6,0,8.61,No,Warning,Medium Risk
+CS23098,Rita Mehta,3,Information Technology,86,60,79,59,82,35,63.0,0,7.42,Yes,Safe,Low Risk
+CS24099,Piyush Mehta,4,Mechanical,66,49,93,34,46,94,63.2,0,7.95,No,Warning,Medium Risk
+CS23100,Chetna Mehta,3,Computer Science,97,86,42,97,88,31,68.8,0,8.06,Yes,Safe,Low Risk
+CS24101,Ananya Iyer,4,Information Technology,46,90,63,73,80,40,69.2,3,8.19,No,Critical,High Risk
+CS24102,Rohan Iyer,4,Electronics,82,92,34,38,60,66,58.0,0,7.69,Yes,Safe,Low Risk
+CS21103,Priya Iyer,1,Mechanical,48,42,86,51,68,33,56.0,1,7.04,No,Critical,High Risk
+CS21104,Kiran Iyer,1,Electronics,64,77,85,48,61,97,73.6,0,8.08,No,Warning,Medium Risk
+CS22105,Deepak Iyer,2,Information Technology,53,40,78,60,93,48,63.8,2,7.58,No,Critical,High Risk
+CS23106,Sneha Iyer,3,Mechanical,58,31,89,66,50,39,55.0,4,7.48,No,Critical,High Risk
+CS23107,Arjun Iyer,3,Mechanical,86,62,88,68,55,79,70.4,0,8.25,Yes,Safe,Low Risk
+CS21108,Pooja Iyer,1,Information Technology,66,75,67,67,32,80,64.2,0,7.45,No,Warning,Medium Risk
+CS21109,Vikram Iyer,1,Civil,89,93,66,59,75,58,70.2,0,8.07,Yes,Safe,Low Risk
+CS23110,Meera Iyer,3,Information Technology,82,42,35,69,86,34,53.2,0,7.09,Yes,Safe,Low Risk
+CS22111,Rahul Iyer,2,Computer Science,60,71,83,52,55,46,61.4,0,7.71,No,Warning,Medium Risk
+CS23112,Divya Iyer,3,Civil,74,64,51,62,91,67,67.0,0,7.98,No,Warning,Medium Risk
+CS23113,Aditya Iyer,3,Computer Science,71,39,48,58,80,76,60.2,0,7.08,No,Warning,Medium Risk
+CS24114,Kavya Iyer,4,Computer Science,58,98,45,88,77,63,74.2,5,8.09,No,Critical,High Risk
+CS23115,Suresh Iyer,3,Computer Science,85,59,90,33,71,58,62.2,0,7.64,Yes,Safe,Low Risk
+CS24116,Nisha Iyer,4,Electronics,83,82,44,47,35,34,48.4,1,7.16,No,Safe,Medium Risk
+CS21117,Rajesh Iyer,1,Computer Science,57,98,47,79,88,77,77.8,5,8.31,No,Critical,High Risk
+CS22118,Swati Iyer,2,Mechanical,83,42,92,82,65,34,63.0,0,7.72,Yes,Safe,Low Risk
+CS22119,Manish Iyer,2,Mechanical,70,60,76,42,77,75,66.0,0,7.38,No,Warning,Medium Risk
+CS23120,Lata Iyer,3,Information Technology,49,88,41,57,32,36,50.8,3,6.69,No,Critical,High Risk
+CS22121,Vivek Iyer,2,Civil,55,38,56,57,59,72,56.4,2,7.43,No,Critical,High Risk
+CS21122,Anjali Iyer,1,Electronics,96,48,46,62,52,44,50.4,0,7.0,Yes,Safe,Low Risk
+CS21123,Sanjay Iyer,1,Information Technology,42,75,60,71,32,52,58.0,3,6.93,No,Critical,High Risk
+CS24124,Rekha Iyer,4,Civil,49,38,90,87,76,95,77.2,5,8.03,No,Critical,High Risk
+CS22125,Nikhil Iyer,2,Civil,44,96,68,88,33,37,64.4,4,7.92,No,Critical,High Risk
+CS24126,Bhavna Iyer,4,Computer Science,73,86,39,40,71,48,56.8,0,6.88,No,Warning,Medium Risk
+CS23127,Harish Iyer,3,Civil,82,71,78,97,67,88,80.2,0,8.52,Yes,Safe,Low Risk
+CS24128,Sunita Iyer,4,Computer Science,92,44,57,85,87,59,66.4,0,7.68,Yes,Safe,Low Risk
+CS24129,Gaurav Iyer,4,Mechanical,68,42,70,84,70,62,65.6,0,7.61,No,Warning,Medium Risk
+CS22130,Preeti Iyer,2,Mechanical,46,41,40,41,85,42,49.8,3,7.09,No,Critical,High Risk
+CS21131,Sachin Iyer,1,Civil,77,72,45,82,75,84,71.6,0,8.33,Yes,Safe,Low Risk
+CS21132,Jyoti Iyer,1,Electronics,80,69,75,43,94,57,67.6,0,7.54,Yes,Safe,Low Risk
+CS24133,Ravi Iyer,4,Information Technology,96,43,74,77,44,65,60.6,0,7.49,Yes,Safe,Low Risk
+CS24134,Suman Iyer,4,Civil,91,33,64,33,53,64,49.4,2,7.03,No,Safe,High Risk
+CS23135,Tushar Iyer,3,Electronics,42,53,48,81,38,48,53.6,1,6.72,No,Critical,High Risk
+CS22136,Geeta Iyer,2,Mechanical,68,88,73,50,77,69,71.4,0,8.2,No,Warning,Medium Risk
+CS21137,Akash Iyer,1,Computer Science,51,50,36,40,64,86,55.2,4,7.12,No,Critical,High Risk
+CS24138,Shweta Iyer,4,Mechanical,59,57,95,44,74,85,71.0,1,7.83,No,Critical,High Risk
+CS24139,Mohit Iyer,4,Civil,84,69,35,58,80,37,55.8,0,6.78,No,Safe,Medium Risk
+CS23140,Komal Iyer,3,Information Technology,91,47,62,67,71,45,58.4,0,6.92,No,Safe,Medium Risk
+CS24141,Varun Iyer,4,Information Technology,50,78,98,59,94,75,80.8,1,8.46,No,Critical,High Risk
+CS21142,Pallavi Iyer,1,Mechanical,43,88,39,70,84,81,72.4,4,7.91,No,Critical,High Risk
+CS24143,Shiv Iyer,4,Computer Science,62,51,88,76,41,85,68.2,0,8.13,No,Warning,Medium Risk
+CS22144,Neha Iyer,2,Mechanical,79,81,97,40,80,69,73.4,0,8.33,Yes,Safe,Low Risk
+CS22145,Yash Iyer,2,Electronics,91,51,39,95,44,97,65.2,0,7.69,Yes,Safe,Low Risk
+CS23146,Asha Iyer,3,Electronics,88,48,60,43,48,62,52.2,0,6.73,No,Safe,Medium Risk
+CS22147,Dev Iyer,2,Computer Science,53,93,89,87,71,70,82.0,2,8.56,No,Critical,High Risk
+CS24148,Rita Iyer,4,Mechanical,82,68,65,37,75,94,67.8,0,7.49,Yes,Safe,Low Risk
+CS24149,Piyush Iyer,4,Mechanical,44,37,77,66,39,41,52.0,5,7.04,No,Critical,High Risk
+CS24150,Chetna Iyer,4,Mechanical,79,35,87,54,71,90,67.4,0,7.81,Yes,Safe,Low Risk
+CS21151,Ananya Patel,1,Mechanical,48,73,40,94,52,35,58.8,2,7.5,No,Critical,High Risk
+CS24152,Rohan Patel,4,Civil,75,50,76,77,66,79,69.6,0,7.86,Yes,Safe,Low Risk
+CS23153,Priya Patel,3,Civil,45,72,38,72,42,79,60.6,3,7.23,No,Critical,High Risk
+CS22154,Kiran Patel,2,Electronics,47,48,74,69,80,46,63.4,5,7.75,No,Critical,High Risk
+CS21155,Deepak Patel,1,Electronics,77,78,72,46,97,41,66.8,0,7.89,Yes,Safe,Low Risk
+CS24156,Sneha Patel,4,Civil,65,32,76,69,53,57,57.4,0,7.13,No,Warning,Medium Risk
+CS24157,Arjun Patel,4,Information Technology,56,47,49,39,67,42,48.8,5,7.0,No,Critical,High Risk
+CS21158,Pooja Patel,1,Electronics,91,46,78,49,50,53,55.2,0,7.4,Yes,Safe,Low Risk
+CS22159,Vikram Patel,2,Mechanical,44,82,76,60,86,66,74.0,4,7.96,No,Critical,High Risk
+CS22160,Meera Patel,2,Electronics,93,90,54,77,86,89,79.2,0,8.67,Yes,Safe,Low Risk
+CS24161,Rahul Patel,4,Civil,75,83,50,55,47,62,59.4,0,7.01,Yes,Safe,Low Risk
+CS24162,Divya Patel,4,Electronics,77,43,96,45,66,40,58.0,0,7.5,Yes,Safe,Low Risk
+CS23163,Aditya Patel,3,Mechanical,74,48,85,41,58,87,63.8,0,7.92,No,Warning,Medium Risk
+CS21164,Kavya Patel,1,Mechanical,45,80,94,77,60,79,78.0,1,8.29,No,Critical,High Risk
+CS21165,Suresh Patel,1,Electronics,48,72,48,47,34,66,53.4,4,7.19,No,Critical,High Risk
+CS22166,Nisha Patel,2,Mechanical,70,30,40,32,62,57,44.2,0,6.57,No,Warning,Medium Risk
+CS24167,Rajesh Patel,4,Computer Science,91,66,60,68,45,36,55.0,0,6.92,No,Safe,Medium Risk
+CS24168,Swati Patel,4,Computer Science,49,93,98,32,95,60,75.6,2,8.09,No,Critical,High Risk
+CS21169,Manish Patel,1,Civil,64,60,83,53,40,97,66.6,0,8.14,No,Warning,Medium Risk
+CS21170,Lata Patel,1,Civil,76,94,94,32,79,90,77.8,0,8.01,Yes,Safe,Low Risk
+CS24171,Vivek Patel,4,Electronics,58,32,75,38,74,60,55.8,1,7.39,No,Critical,High Risk
+CS23172,Anjali Patel,3,Information Technology,44,75,73,52,89,91,76.0,2,8.53,No,Critical,High Risk
+CS21173,Sanjay Patel,1,Mechanical,44,67,55,35,55,35,49.4,3,7.16,No,Critical,High Risk
+CS24174,Rekha Patel,4,Civil,72,62,34,54,66,75,58.2,0,7.59,No,Warning,Medium Risk
+CS21175,Nikhil Patel,1,Electronics,59,45,77,85,81,86,74.8,4,8.09,No,Critical,High Risk
+CS22176,Bhavna Patel,2,Mechanical,86,93,77,96,64,40,74.0,0,8.35,Yes,Safe,Low Risk
+CS21177,Harish Patel,1,Mechanical,80,53,67,71,43,40,54.8,0,6.98,No,Safe,Medium Risk
+CS23178,Sunita Patel,3,Electronics,70,84,51,86,74,87,76.4,0,7.94,No,Warning,Medium Risk
+CS23179,Gaurav Patel,3,Civil,69,65,37,39,81,76,59.6,0,7.39,No,Warning,Medium Risk
+CS22180,Preeti Patel,2,Computer Science,51,86,34,46,38,60,52.8,3,6.89,No,Critical,High Risk
+CS21181,Sachin Patel,1,Civil,51,87,77,77,86,39,73.2,5,7.84,No,Critical,High Risk
+CS23182,Jyoti Patel,3,Mechanical,62,65,61,44,33,53,51.2,0,6.92,No,Warning,Medium Risk
+CS24183,Ravi Patel,4,Civil,49,63,63,87,57,66,67.2,4,7.56,No,Critical,High Risk
+CS22184,Suman Patel,2,Computer Science,70,52,86,41,70,74,64.6,0,7.82,No,Warning,Medium Risk
+CS23185,Tushar Patel,3,Electronics,96,50,52,76,95,58,66.2,0,7.44,Yes,Safe,Low Risk
+CS22186,Geeta Patel,2,Information Technology,57,93,33,76,77,89,73.6,5,7.85,No,Critical,High Risk
+CS21187,Akash Patel,1,Computer Science,61,80,91,97,82,82,86.4,0,9.11,No,Warning,Medium Risk
+CS21188,Shweta Patel,1,Information Technology,62,39,87,89,96,74,77.0,0,8.04,No,Warning,Medium Risk
+CS22189,Mohit Patel,2,Information Technology,69,94,37,45,96,49,64.2,0,7.47,No,Warning,Medium Risk
+CS22190,Komal Patel,2,Electronics,87,58,74,96,66,40,66.8,0,7.57,Yes,Safe,Low Risk
+CS23191,Varun Patel,3,Information Technology,82,68,98,41,94,51,70.4,0,8.05,Yes,Safe,Low Risk
+CS22192,Pallavi Patel,2,Information Technology,84,73,35,33,40,35,43.2,2,6.69,No,Safe,High Risk
+CS23193,Shiv Patel,3,Information Technology,91,83,33,93,67,68,68.8,0,7.87,Yes,Safe,Low Risk
+CS24194,Neha Patel,4,Electronics,71,39,37,50,86,83,59.0,0,7.33,No,Warning,Medium Risk
+CS22195,Yash Patel,2,Electronics,80,48,70,70,74,81,68.6,0,7.58,Yes,Safe,Low Risk
+CS23196,Asha Patel,3,Civil,77,43,70,60,89,45,61.4,0,7.29,Yes,Safe,Low Risk
+CS22197,Dev Patel,2,Information Technology,48,36,67,79,83,61,65.2,2,7.94,No,Critical,High Risk
+CS23198,Rita Patel,3,Information Technology,90,50,93,95,89,93,84.0,0,9.02,Yes,Safe,Low Risk
+CS24199,Piyush Patel,4,Computer Science,47,80,94,88,60,57,75.8,5,8.15,No,Critical,High Risk
+CS21200,Chetna Patel,1,Electronics,73,90,66,98,31,43,65.6,0,7.65,No,Warning,Medium Risk
+CS23201,Ananya Rao,3,Electronics,90,81,76,35,81,36,61.8,0,7.56,Yes,Safe,Low Risk
+CS22202,Rohan Rao,2,Electronics,77,66,39,79,94,87,73.0,0,8.33,Yes,Safe,Low Risk
+CS23203,Priya Rao,3,Civil,85,45,46,42,80,77,58.0,0,7.53,Yes,Safe,Low Risk
+CS23204,Kiran Rao,3,Civil,65,48,55,95,81,94,74.6,0,7.84,No,Warning,Medium Risk
+CS21205,Deepak Rao,1,Information Technology,87,72,90,96,88,49,79.0,0,8.53,Yes,Safe,Low Risk
+CS22206,Sneha Rao,2,Electronics,81,70,50,80,68,73,68.2,0,7.86,Yes,Safe,Low Risk
+CS24207,Arjun Rao,4,Civil,61,90,32,77,72,44,63.0,0,7.95,No,Warning,Medium Risk
+CS23208,Pooja Rao,3,Computer Science,80,90,63,59,36,91,67.8,0,7.57,Yes,Safe,Low Risk
+CS24209,Vikram Rao,4,Information Technology,94,61,34,44,54,32,45.0,1,6.43,No,Safe,Medium Risk
+CS22210,Meera Rao,2,Mechanical,86,56,82,94,90,37,71.8,0,8.21,Yes,Safe,Low Risk
+CS22211,Rahul Rao,2,Civil,62,91,97,78,70,52,77.6,0,8.34,No,Warning,Medium Risk
+CS23212,Divya Rao,3,Civil,64,63,91,54,61,65,66.8,0,7.82,No,Warning,Medium Risk
+CS22213,Aditya Rao,2,Electronics,91,66,56,92,70,91,75.0,0,8.1,Yes,Safe,Low Risk
+CS23214,Kavya Rao,3,Electronics,49,78,80,74,48,67,69.4,1,7.75,No,Critical,High Risk
+CS21215,Suresh Rao,1,Electronics,70,62,91,57,55,98,72.6,0,7.91,No,Warning,Medium Risk
+CS23216,Nisha Rao,3,Information Technology,48,60,61,36,97,58,62.4,2,7.17,No,Critical,High Risk
+CS24217,Rajesh Rao,4,Electronics,87,90,42,47,30,50,51.8,0,6.87,No,Safe,Medium Risk
+CS24218,Swati Rao,4,Mechanical,83,55,66,71,66,37,59.0,0,7.67,Yes,Safe,Low Risk
+CS21219,Manish Rao,1,Civil,56,98,34,52,83,52,63.8,1,8.01,No,Critical,High Risk
+CS24220,Lata Rao,4,Mechanical,53,67,34,31,68,43,48.6,3,6.6,No,Critical,High Risk
+CS24221,Vivek Rao,4,Information Technology,96,94,89,64,54,44,69.0,0,7.76,Yes,Safe,Low Risk
+CS24222,Anjali Rao,4,Electronics,87,53,31,73,67,54,55.6,0,6.9,No,Safe,Medium Risk
+CS24223,Sanjay Rao,4,Mechanical,74,71,41,81,42,53,57.6,0,7.65,No,Warning,Medium Risk
+CS24224,Rekha Rao,4,Electronics,57,30,63,79,60,87,63.8,3,7.97,No,Critical,High Risk
+CS23225,Nikhil Rao,3,Civil,88,31,63,76,60,37,53.4,0,7.17,Yes,Safe,Low Risk
+CS24226,Bhavna Rao,4,Electronics,52,81,94,69,45,67,71.2,3,8.11,No,Critical,High Risk
+CS22227,Harish Rao,2,Information Technology,72,49,88,77,83,90,77.4,0,8.56,No,Warning,Medium Risk
+CS22228,Sunita Rao,2,Information Technology,85,40,97,87,97,76,79.4,0,8.13,Yes,Safe,Low Risk
+CS21229,Gaurav Rao,1,Computer Science,95,94,55,98,49,51,69.4,0,7.78,Yes,Safe,Low Risk
+CS24230,Preeti Rao,4,Computer Science,85,56,92,41,95,87,74.2,0,8.43,Yes,Safe,Low Risk
+CS24231,Sachin Rao,4,Information Technology,74,83,88,37,89,69,73.2,0,8.3,No,Warning,Medium Risk
+CS24232,Jyoti Rao,4,Electronics,94,30,57,39,35,84,49.0,1,6.96,No,Safe,Medium Risk
+CS21233,Ravi Rao,1,Computer Science,72,34,66,82,53,47,56.4,0,7.41,No,Warning,Medium Risk
+CS24234,Suman Rao,4,Electronics,66,87,78,78,40,47,66.0,0,7.85,No,Warning,Medium Risk
+CS23235,Tushar Rao,3,Computer Science,53,98,80,97,46,58,75.8,1,8.47,No,Critical,High Risk
+CS23236,Geeta Rao,3,Mechanical,85,84,98,78,59,61,76.0,0,8.25,Yes,Safe,Low Risk
+CS22237,Akash Rao,2,Electronics,54,44,34,83,32,60,50.6,2,6.54,No,Critical,High Risk
+CS21238,Shweta Rao,1,Mechanical,80,36,61,35,81,86,59.8,0,7.18,Yes,Safe,Low Risk
+CS22239,Mohit Rao,2,Computer Science,50,94,67,59,70,71,72.2,2,7.91,No,Critical,High Risk
+CS22240,Komal Rao,2,Civil,56,82,68,65,37,52,60.8,4,7.49,No,Critical,High Risk
